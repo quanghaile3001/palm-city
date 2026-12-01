@@ -77,8 +77,10 @@ Nguyên tắc: token tốn nhất ở việc đọc lại tài liệu dài và J
 
 - CTA Facebook: token không có quyền sửa bài Page, nên gắn CTA Tìm hiểu thêm + URL 4 UTM trên creative, giữ đúng Post ID gốc. Preview đã có nút.
 - CTA Instagram: Hải chốt IG không cần set CTA.
+- CTA Facebook: Hải chốt lại 02/12 - BẮT BUỘC CTA cho cả Reach và Video View (bỏ ghi chú "không cần CTA" trước đó).
 - Instagram qua API bị chặn lỗi 100/1885183, có hay không CTA đều bị: app Meta 1931839291309081 đang ở chế độ phát triển. Không thiếu quyền token. Cần Hải chuyển app sang Live; sau đó kiểm token rồi set IG bằng API.
 - Đã ghi vào Sheet hướng dẫn, mục 09 CTA / URL (C22:F22).
+- Hải lưu ý 02/12: bài đã có ads thì thường không gắn thêm CTA lên bài gốc được, phải xóa ads rồi mới gắn. Vì vậy phải gắn CTA lên bài gốc TRƯỚC khi tạo ad đầu tiên.
 
 ## 6. Việc cần làm tiếp
 
