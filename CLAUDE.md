@@ -51,5 +51,17 @@ CHỈ Facebook cần CTA. Instagram, TikTok và nền tảng khác: không cần
 - Máy chỉ có PowerShell 5.1: biến không phân biệt hoa thường; không dùng `$pid`; set TLS 1.2.
 - Chrome: dùng profile "via ads Ngân Vy".
 
+## Làm trên Mac 02/12 (GHI-CHU.md - đọc file này khi bắt đầu chat)
+- Đã set 02/12: EDGE (FB nhóm "Real estate x Green Building - HCM" 185k, IG 50k), Golf/Tennis (FB 185k mỗi nhóm, IG 50k mỗi nhóm), Garden/Palmtone vào Lifestyle. TikTok Golf mô phỏng 200k trần tổng. FB Normal 3.942.000/ngày; FB thường 7.322.400/7.500.000 đã duyệt; IG tổng 800k.
+- TikTok "Khai mở ánh sáng" bật lại 200k/ngày, trần 400k tổng; `integrations/tt_cap_guard.py` tắt khi ≥390k (chạy 14h/17h/22h).
+- Bài VIDEO FB: gắn CTA bằng API (POST /{video_id} call_to_action) thì API báo LEARN_MORE nhưng TRÊN PAGE KHÔNG HIỆN thanh "Tìm hiểu thêm" (Hải phát hiện 02/12, bài Hành trình 1777746496655995). KHÔNG dùng cách này. Kiểm CTA phải nhìn trên page (thanh PALM-CITY.COM.VN + nút Tìm hiểu thêm dưới video), không chỉ tin GET API. Gắn CTA bằng Ads Manager > Cập nhật bài viết. Dấu hiệu API đúng: call_to_action.value có link_format=VIDEO_LPP và attachments.type=video_direct_response (sai: video_inline, không có link_format). Nếu bài đã có CTA kiểu API, nút "Cập nhật bài viết" bị mờ → đổi tạm sang "Xem chi tiết" cập nhật, rồi đổi về "Tìm hiểu thêm" cập nhật (đã làm 02/12 bài Hành trình).
+- TikTok campaign Normal 1882313690394658 đã đủ 30 nhóm (giới hạn Smart+). Hải 02/12: KHÔNG xóa adgroup camp cũ - camp đầy thì nhân bản camp mới. Post Normal mới đặt vào **Normal 2 = 1883473367368145** (tạo 02/12 21:05, đang 5/30 nhóm). Camp đầy tiếp → tạo Normal 3, tương tự Giải mã.
+- TikTok schedule_start_time là giờ UTC (KHÔNG cộng 7), đặt >= 15-20 phút sau lúc gửi. 02/12 lỗi +7 làm Golf + Hành trình trễ, đã sửa (tt_create_spark.py cũng đã sửa).
+- TikTok post ẢNH: identity/video/get KHÔNG trả về → lấy item_id từ trang profile (link /photo/<id>), tạo Smart+ ad ad_format CAROUSEL_ADS bằng API được (02/12). Kiểm post mới TikTok phải gồm cả ảnh.
+- TikTok ngân sách trọn đời (BUDGET_MODE_TOTAL) bị từ chối: tối thiểu 5.800.000đ → dùng daily 200k + canh tắt khi chạm 200k tổng.
+- API KHÔNG gắn được CTA lên bài ẢNH FB (#100) → gắn qua Ads Manager rồi tạo ad bằng API. Reel IG lỗi 1815279 → upload video vào thư viện ad account bằng API rồi chọn lại.
+- Script Python ở `integrations/` đọc token `~/.palmcity/secrets.env` (Mac). Máy Windows dùng .dpapi + PowerShell.
+- Change Log Mac ghi tới FB 1003, TikTok 195.
+
 ## Lịch
 8h - 11h - 14h - 17h - 22h: kiểm post mới FB/IG/TikTok và set theo rule.

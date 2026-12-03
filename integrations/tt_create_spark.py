@@ -4,7 +4,8 @@ from palm_api import *
 name, item, adname, camp, ints = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5].split(',')
 src = tt('smart_plus/adgroup/get', {'advertiser_id': ADV, 'filtering': {'adgroup_ids': ['1883365829453218']}})['data']['list'][0]
 ts = dict(src['targeting_spec']); ts['interest_category_ids'] = ints; ts.pop('vertical_sensitivity_id', None)
-start = datetime.datetime.now(datetime.UTC) + datetime.timedelta(hours=7, minutes=2)
+# TikTok schedule_start_time là giờ UTC (không cộng 7), phải >= 15 phút sau thời điểm gửi
+start = datetime.datetime.now(datetime.UTC) + datetime.timedelta(minutes=20)
 body = {'request_id': str(int(time.time()*1000)), 'advertiser_id': ADV, 'campaign_id': camp, 'adgroup_name': name,
         'budget_mode': 'BUDGET_MODE_DYNAMIC_DAILY_BUDGET', 'budget': 200000, 'schedule_type': 'SCHEDULE_FROM_NOW',
         'schedule_start_time': start.strftime('%Y-%m-%d %H:%M:%S'), 'optimization_goal': 'REACH', 'billing_event': 'CPM',
