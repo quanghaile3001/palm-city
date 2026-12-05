@@ -1,0 +1,5 @@
+/* Scoped public inventory additions. No change to the existing board or admin. */
+header .tabs a.quote-nav-link{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:5px 12px;border:1px solid rgba(255,255,255,.22);border-radius:6px;color:inherit;text-decoration:none;font-size:14px;white-space:nowrap}
+.quote-detail-link{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;padding:11px 14px;background:#3d4c3c;color:#f6f6ef;text-decoration:none;border-radius:6px;font-size:14px;font-weight:500;margin:14px 0}
+.quote-detail-link:focus-visible,header .tabs a.quote-nav-link:focus-visible{outline:2px solid #708568;outline-offset:3px}
+@media(max-width:900px){header .tabs{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-columns:auto}header .tabs a.quote-nav-link{font-size:10px;min-height:34px;padding:4px 5px}}

@@ -1,0 +1,266 @@
+
+##### VBTT
+B1='#REF!' {=#REF!} | C1='#REF!' {=#REF!} | D1='#REF!' {=#REF!} | E1='#REF!' {=#REF!} | F1='#REF!' {=#REF!} | H1=8
+A2='BẢNG MINH HỌA THÔNG TIN SẢN PHẨM\nPRODUCT INFORMATION ILLUS | M2='Early birds' | N2='Mức ưu đãi' | P2='Mua sỉ' | Q2='Mức ưu đãi' | S2='Nhóm Khách' | T2='Mức ưu đãi' | W2='Tháp' | X2='Loại căn' | Y2='Bàn giao' | Z2='Hướng view' | AA2='Diện tích thông thủy' | AB2='Giá trị cọc' | AD2='Quốc tịch'
+A3='TẠI THỜI ĐIỂM KÝ VĂN BẢN THỎA THUẬN\nAS OF THE DATE OF SIGN | M3='GĐ1 \n(trước 31/08)' | N3=0.01 | P3='1 căn\n1 unit' | Q3=0 | S3='TAS' | T3=0.01 | W3=3 | X3='Chọn căn' | Z3='View Sông Giồng Ông Tố' | AB3=0 | AD3='Việt Nam'
+A4='Mã sản phẩm\nType' | B4='Tháp\nTower' | C4='Loại sản phẩm\nType' | D4='Hướng view\nView' | E4='Diện tích thông thủy dự kiến (m²)\nEst. NSA (m²)' | F4='Diện tích tim tường dự kiến (m²)\nEst. GFA (m²)' | G4='Quốc tịch\nNationality' | H4='Giá trị niêm yết chưa bao gồm VAT và PBT\nPublished value e | M4='GĐ2 \n(Từ 01/09-30/09)' | N4=0.005 | P4='Từ 2 căn\nFrom 2 units' | Q4=0.005 | S4='Palm Heights/Palm Residence' | T4=0.01 | W4=4 | X4='1PN' | Z4='View Khu TT Nam Rạch Chiếc' | AB4=100000000 | AD4='Nước ngoài'
+M5='Không áp dụng' | N5=0 | P5='Từ 3 căn\nFrom 3 units' | Q5=0.01 | S5='OCB' | T5=0.01 | X5='2PN thường' | Y5='Hoàn thiện nội thất' | AB5=100000000
+A6='TỔNG ƯU ĐÃI (Chưa bao gồm VAT) (nếu có)\nTOTAL OF INCENTIVE | G6=0 | H6=0 {=H5*G6}
+A7='CHI TIẾT GIÁ TRỊ QUY ĐỔI\nOFFICIAL EXCHANGE VALUE DETAILS'
+A8='Giá trị Thuần tạm tính (chưa bao gồm VAT & PBT)\nEst. Net v | H8=0 {=H5-H6}
+A9='Thuế VAT tạm tính\nEst. VAT' | H9=0 {=ROUND($H$8*0.1,0)}
+A10='Giá trị tạm tính (bao gồm VAT + chưa gồm Phí bảo trì)\nEst. | H10=0 {=H8+H9}
+A11='Đơn giá thuần TB dự kiến/DT tim tường \nNet Value/GFA' | H11=None {=IFERROR(H8/$F$5,"")}
+A12='Đơn giá TB dự kiến/DT tim tường\nGross Value/GFA' | H12=None {=IFERROR(H10/$F$5,"")}
+A13='TIẾN ĐỘ TÀI CHÍNH CHI TIẾT\nDETAILED FINANCING SCHEDULE'
+A14='Đợt\nNo.' | B14='Thời gian\nTiming' | E14='Phần trăm\nPercentage' | F14='Giá trị\nValue' | H14='% Lũy kế\nAccumulated'
+A15=1 | B15='Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã | E15=0.05 | F15=0 {=ROUNDDOWN(($H$8+H9)*$E15,-6)} | H15=0.05 {=SUM($E$15:E15)}
+A16='TỔNG CỘNG\nTOTAL' | E16=0.05 {=SUM(E15)} | F16=0 {=SUM(F15:G15)}
+A18='Bảng Minh Họa Thông Tin Sản Phẩm này là một phần không tách
+A19='XÁC NHẬN CỦA KHÁCH HÀNG\nCUSTOMER’S CONFIRMATION\n(Ký và gh | F19='XÁC NHẬN CỦA CÔNG TY CỔ PHẦN KINH DOANH NHÀ HV REALTY\nCONF
+A21='Ngày / Date: ……/……/…………' | F21='Ngày / Date: ……/……/…………'
+
+##### PATC chuẩn_Toàn bộ
+B1='#REF!' {=#REF!} | C1='#REF!' {=#REF!} | D1='#REF!' {=#REF!} | E1='#REF!' {=#REF!} | F1='#REF!' {=#REF!} | H1='#REF!' {=#REF!}
+A2='BẢNG MINH HỌA THÔNG TIN SẢN PHẨM\nPRODUCT INFORMATION ILLUS | M2='Early birds' | N2='Mức ưu đãi' | P2='Mua sỉ' | Q2='Mức ưu đãi' | S2='Nhóm Khách' | T2='Mức ưu đãi' | W2='Tháp' | X2='Loại căn' | Y2='Bàn giao' | Z2='Hướng view' | AA2='Diện tích thông thủy' | AB2='Giá trị cọc' | AD2='Quốc tịch'
+A3='PATC CHUẨN/ STANDARD FINANCIAL PLAN' | M3='GĐ1 \n(trước 31/08)' | N3=0.01 | P3='1 căn\n1 unit' | Q3=0 | S3='TAS' | T3=0.01 | W3=3 | X3='Chọn căn' | Z3='View Sông Giồng Ông Tố' | AB3=0 | AD3='Việt Nam'
+A4='Mã sản phẩm\nType' | B4='Tháp\nTower' | C4='Loại sản phẩm\nType' | D4='Hướng view\nView' | E4='Diện tích thông thủy dự kiến (m²)\nEst. NSA (m²)' | F4='Diện tích tim tường dự kiến (m²)\nEst. GFA (m²)' | G4='Quốc tịch\nNationality' | H4='Giá trị niêm yết chưa bao gồm VAT và PBT\nPublished value e | M4='GĐ2 \n(Từ 01/09-30/09)' | N4=0.005 | P4='Từ 2 căn\nFrom 2 units' | Q4=0.005 | S4='Palm Heights/Palm Residence' | T4=0.01 | W4=4 | X4='1PN' | Z4='View Khu TT Nam Rạch Chiếc' | AB4=100000000 | AD4='Nước ngoài'
+M5='Không áp dụng' | N5=0 | P5='Từ 3 căn\nFrom 3 units' | Q5=0.01 | S5='OCB' | T5=0.01 | X5='2PN thường' | Y5='Hoàn thiện nội thất' | AB5=100000000 | AD5='RHC đặc quyền trải nghiệm'
+A6='Nội dung ưu đãi (theo Chính sách ưu đãi do Chủ Đầu Tư công  | G6='Mức ưu đãi\nIncentive rate' | H6='Giá trị quy đổi\nExchange Value' | P6='Từ 5 căn\nFrom 5 units' | Q6=0.015 | S6='HVP' | T6=0.01 | V6='    ' | X6='2PN đặc biệt' | Y6='Hoàn thiện nội thất' | AB6=100000000 | AD6='Căn hộ thường <100 m2' | AE6=236000000 {=(178+58)*10^6}
+A7='ƯU ĐÃI ĐƯỢC CẤN TRỪ TRỰC TIẾP VÀO GIÁ TRỊ NIÊM YẾT (CHƯA BA | D7='Ưu đãi bằng quà tặng (iPhone duo) trị giá 65,000,000 VND\n  | H7=0 | S7='Không áp dụng' | T7=0 | X7='3PN thường' | Y7='Hoàn thiện nội thất' | AB7=100000000 | AD7='Căn hộ thường >100 m2' | AE7=356000000 {=(268+88)*10^6}
+D8='Theo Phương án tài chính\nAs Financial Scheme' | G8=0.11 | H8=0 {=$G8*($H$5-$H$7)} | X8='3PN đặc biệt' | Y8='Hoàn thiện nội thất' | AB8=100000000 | AD8='Căn Garden < 100 m2' | AE8=268000000
+D9='Ưu đãi Early Birds\nEarly Birds Program Incentive' | F9='Không áp dụng' | G9=0 {=VLOOKUP(F9,$M$3:$N$5,2,FALSE)} | H9=0 {=$G9*($H$5-$H$7)} | X9='Duplex' | Y9='Thô' | AB9=500000000 | AD9='Căn Garden > 100 m2' | AE9=468000000
+D10='Ưu đãi Chương trình Khách hàng đăng ký sỉ (*)\nBulk-Registe | F10='1 căn\n1 unit' | G10=0 {=VLOOKUP(F10,$P$3:$Q$6,2,FALSE)} | H10=0 {=$G10*($H$5-$H$7)} | X10='Penthouse' | Y10='Thô' | AB10=1000000000 | AD10='Penthouse' | AE10=2500000000
+D11='Ưu đãi Chương trình Khách hàng thân thiết\nLoyalty Customer | F11='Không áp dụng' | G11=0 {=VLOOKUP(F11,$S$3:$T$7,2,FALSE)} | H11=0 {=$G11*($H$5-$H$7)} | AD11='Không áp dụng' | AE11=0
+D12='Ưu đãi Chương trình đặc quyền trải nghiệm\n(Áp dụng ngày 05 | F12='Không áp dụng' | G12=None {=IFERROR(H12/$H$5,"")} | H12=0 {=VLOOKUP($F$12,$AD$6:$AE$11,2,FALSE)}
+D13='Ưu đãi khác (nếu có)\nOthers Incentive (if any)' | H13=0 {=G13*(H5-H7)}
+A14='TỔNG ƯU ĐÃI (Chưa bao gồm VAT)\nTOTAL OF INCENTIVES (Not in | G14=0 {=IFERROR(H14/H5,)} | H14=0 {=SUM(H7:H13)}
+A15='CHI TIẾT GIÁ TRỊ QUY ĐỔI (SAU KHI TRỪ ƯU ĐÃI)\nOFFICIAL EXC
+A16='Giá trị Thuần (chưa bao gồm VAT & PBT)\nNet value (excludin | H16=0 {=H5-H14}
+A17='Thuế VAT\nVAT' | H17=0 {=ROUND($H$16*0.1,0)}
+A18='Giá trị chính thức sau khi trừ ưu đãi (bao gồm VAT & chưa g | H18=0 {=H16+H17}
+A19='Đơn giá thuần TB dự kiến/DT tim tường \nNet Value/GFA' | H19=None {=IFERROR(H16/F5,"")}
+A20='Đơn giá TB dự kiến/DT tim tường\nGross Value/GFA' | H20=None {=IFERROR(H18/F5,"")}
+A21='TIẾN ĐỘ TÀI CHÍNH CHI TIẾT\nDETAILED FINANCING SCHEDULE'
+A22='Đợt\nNo.' | B22='Thời gian\nTiming' | E22='Phần trăm\nPercentage' | F22='Giá trị\nValue' | H22='% Lũy kế\nAccumulated'
+A23=1 | B23='Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã | E23=0.05 | F23=0 {=ROUNDDOWN(H5*1.1*$E23,-6)} | H23=0.05 {=SUM($E$23:E23)}
+A24=2 {=MAX($A$23:A23)+1} | B24='Ký Hợp đồng mua bán (HĐMB)\nSign the Sales and Purchase Agr | E24=0.05 | F24=0 {=H24*(H16+H17)-SUM(F23:G23)} | H24=0.1 {=SUM($E$23:E24)}
+A25=3 {=MAX($A$23:A24)+1} | B25='Trong vòng 3 tháng kể từ ngày ký HĐMB\nWithin 3 months from | E25=0.05 | F25=0 {=($H$16+$H$17)*$E25} | H25=0.15000000000000002 {=SUM($E$23:E25)}
+A26=4 {=MAX($A$23:A25)+1} | B26='Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 3\nWithin | E26=0.05 | F26=0 {=($H$16+$H$17)*$E26} | H26=0.2 {=SUM($E$23:E26)}
+A27=5 {=MAX($A$23:A26)+1} | B27='Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 4\nWithin | E27=0.1 | F27=0 {=($H$16+$H$17)*$E27} | H27=0.30000000000000004 {=SUM($E$23:E27)}
+A28=6 {=MAX($A$23:A27)+1} | B28='Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 5\nWithin | E28=0.1 | F28=0 {=($H$16+$H$17)*$E28} | H28=0.4 {=SUM($E$23:E28)}
+A29=7 {=MAX($A$23:A28)+1} | B29='Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 6\nWithin | E29=0.1 | F29=0 {=($H$16+$H$17)*$E29} | H29=0.5 {=SUM($E$23:E29)}
+A30=8 {=MAX($A$23:A29)+1} | B30='Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 7\nWithin | E30=0.1 | F30=0 {=($H$16+$H$17)*$E30} | H30=0.6 {=SUM($E$23:E30)}
+A31=9 {=MAX($A$23:A30)+1} | B31='Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 8\nWithin | E31=0.1 | F31=0 {=($H$16+$H$17)*$E31} | H31=0.7 {=SUM($E$23:E31)}
+A32=10 | B32='Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo | E32=0.25 | F32=0 {=($H$16+$H$17)*$E32} | H32=0.95 {=SUM($E$23:E32)}
+B33='Phí Bảo trì\nMaintenance Fee' | E33=0.02 | F33=0 {=IFERROR(E33*H16,0)} | H33=0.97 {=SUM($E$23:E33)}
+A34='Đợt cuối' | B34='Cấp Giấy Chứng Nhận Quyền sở hữu\nIssuance of the Ownership | E34=0.05 | F34=0 {=($H$16+$H$17)*$E34} | H34=1.02 {=SUM($E$23:E34)}
+A35='TỔNG CỘNG\nTOTAL' | E35=1.02 {=SUM(E23:E34)} | F35=0 {=SUM(F23:G34)}
+A37='Bảng Minh Họa Thông Tin Sản Phẩm này là một phần không tách
+A38='XÁC NHẬN CỦA KHÁCH HÀNG\nCUSTOMER’S CONFIRMATION\n(Ký và gh | F38='XÁC NHẬN CỦA CÔNG TY CỔ PHẦN KINH DOANH NHÀ HV REALTY\nCONF
+A40='Ngày / Date: ……/……/…………' | F40='Ngày / Date: ……/……/…………'
+
+##### PATC vay_Toàn bộ
+B1='#REF!' {=#REF!} | C1='#REF!' {=#REF!} | D1='#REF!' {=#REF!} | E1='#REF!' {=#REF!} | F1='#REF!' {=#REF!} | H1='#REF!' {=#REF!}
+A2='BẢNG MINH HỌA THÔNG TIN SẢN PHẨM\nPRODUCT INFORMATION ILLUS | M2='Early birds' | N2='Mức ưu đãi' | P2='Mua sỉ' | Q2='Mức ưu đãi' | S2='Nhóm Khách' | T2='Mức ưu đãi' | W2='Tháp' | X2='Loại căn' | Y2='Bàn giao' | Z2='Hướng view' | AA2='Diện tích thông thủy' | AB2='Cọc' | AD2='Quốc tịch'
+A3='PATC VAY NGÂN HÀNG/ BANK-LOAN FINANCIAL SCHEDULE' | M3='GĐ1 \n(trước 31/08)' | N3=0.01 | P3='1 căn\n1 unit' | Q3=0 | S3='TAS' | T3=0.01 | W3=3 | X3='Chọn căn' | Z3='View Sông Giồng Ông Tố' | AB3=0 | AD3='Việt Nam'
+A4='Mã sản phẩm\nType' | B4='Tháp\nTower' | C4='Loại sản phẩm\nType' | D4='Hướng view\nView' | E4='Diện tích thông thủy dự kiến (m²)\nEst. NSA (m²)' | F4='Diện tích tim tường dự kiến (m²)\nEst. GFA (m²)' | G4='Quốc tịch\nNationality' | H4='Giá trị niêm yết chưa bao gồm VAT và PBT\nPublished value e | M4='GĐ2 \n(Từ 01/09-30/09)' | N4=0.005 | P4='Từ 2 căn\nFrom 2 units' | Q4=0.005 | S4='Palm Heights/Palm Residence' | T4=0.01 | W4=4 | X4='1PN' | Z4='View Khu TT Nam Rạch Chiếc' | AB4=100000000 | AD4='Nước ngoài'
+M5='Không áp dụng' | N5=0 | P5='Từ 3 căn\nFrom 3 units' | Q5=0.01 | S5='OCB' | T5=0.01 | X5='2PN thường' | Y5='Hoàn thiện nội thất' | AB5=100000000 | AD5='RHC đặc quyền trải nghiệm'
+A6='Nội dung ưu đãi (theo Chính sách ưu đãi do Chủ Đầu Tư công  | G6='Mức ưu đãi\nIncentive rate' | H6='Giá trị quy đổi\nExchange Value' | P6='Từ 5 căn\nFrom 5 units' | Q6=0.015 | S6='HVP' | T6=0.01 | V6='    ' | X6='2PN đặc biệt' | Y6='Hoàn thiện nội thất' | AB6=100000000 | AD6='Căn hộ thường <100 m2' | AE6=236000000 {=(178+58)*10^6}
+A7='ƯU ĐÃI ĐƯỢC CẤN TRỪ TRỰC TIẾP VÀO GIÁ TRỊ NIÊM YẾT (CHƯA BA | D7='Ưu đãi bằng quà tặng (iPhone duo) trị giá 65,000,000 VND\n  | S7='Không áp dụng' | T7=0 | X7='3PN thường' | Y7='Hoàn thiện nội thất' | AB7=100000000 | AD7='Căn hộ thường >100 m2' | AE7=356000000 {=(268+88)*10^6}
+D8='Theo Phương án tài chính\nAs Financial Scheme' | G8=0 | H8=0 {=G8*($H$5-$H$7)} | X8='3PN đặc biệt' | Y8='Hoàn thiện nội thất' | AB8=100000000 | AD8='Căn Garden < 100 m2' | AE8=268000000
+D9='Ưu đãi Early Birds\nEarly Birds Program Incentive' | F9='Không áp dụng' | G9=0 {=VLOOKUP(F9,$M$3:$N$5,2,FALSE)} | H9=0 {=G9*($H$5-$H$7)} | X9='Duplex' | Y9='Thô' | AB9=500000000 | AD9='Căn Garden > 100 m2' | AE9=468000000
+D10='Ưu đãi Chương trình Khách hàng đăng ký sỉ (*)\nBulk-Registe | F10='1 căn\n1 unit' | G10=0 {=VLOOKUP(F10,$P$3:$Q$6,2,FALSE)} | H10=0 {=G10*($H$5-$H$7)} | X10='Penthouse' | Y10='Thô' | AB10=1000000000 | AD10='Penthouse' | AE10=2500000000
+D11='Ưu đãi Chương trình Khách hàng thân thiết\nLoyalty Customer | F11='Không áp dụng' | G11=0 {=VLOOKUP(F11,$S$3:$T$7,2,FALSE)} | H11=0 {=G11*($H$5-$H$7)} | AD11='Không áp dụng' | AE11=0
+D12='Ưu đãi Chương trình đặc quyền trải nghiệm\n(Áp dụng ngày 05 | F12='Không áp dụng' | G12=None {=IFERROR(H12/$H$5,"")} | H12=0 {=VLOOKUP($F$12,$AD$6:$AE$11,2,FALSE)}
+D13='Ưu đãi khác (nếu có)\nOthers Incentive (if any)' | H13=0 {=G13*(H5-H7)}
+A14='TỔNG ƯU ĐÃI (Chưa bao gồm VAT)\nTOTAL OF INCENTIVES (Not in | G14=0 {=IFERROR(H14/H5,)} | H14=0 {=SUM(H7:H13)}
+A15='CHI TIẾT GIÁ TRỊ QUY ĐỔI (SAU KHI TRỪ ƯU ĐÃI)\nOFFICIAL EXC
+A16='Giá trị Thuần (chưa bao gồm VAT & PBT)\nNet value (excludin | H16=0 {=H5-H14}
+A17='Thuế VAT\nVAT' | H17=0 {=ROUND($H$16*0.1,0)}
+A18='Giá trị chính thức sau khi trừ ưu đãi (bao gồm VAT & chưa g | H18=0 {=H16+H17}
+A19='Đơn giá thuần TB dự kiến/DT tim tường \nNet Value/GFA' | H19=None {=IFERROR(H16/F5,"")}
+A20='Đơn giá TB dự kiến/DT tim tường\nGross Value/GFA' | H20=None {=IFERROR(H18/F5,"")}
+A21='TIẾN ĐỘ TÀI CHÍNH CHI TIẾT\nDETAILED FINANCING SCHEDULE'
+A22='Đợt\nNo.' | B22='Thời gian\nTiming' | D22="Khách hàng\nCustomer's Financing Schedule" | F22="Ngân hàng\nBank's Financing Schedule" | H22='% Lũy kế\nAccumulated'
+D23='%' | E23='Giá trị/Value' | F23='%' | G23='Giá trị/Value'
+A24=1 | B24='Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã | D24=0.05 | E24=0 {=ROUNDDOWN(H5*1.1*$D24,-6)} | H24=0.05 {=SUM($D$24:D24)+SUM($F$24:F24)}
+A25=2 {=MAX($A$24:A24)+1} | B25='Ký Hợp đồng mua bán (HĐMB)\nSign the Sales and Purchase Agr | D25=0.05 | E25=0 {=H25*(H16+H17)-SUM(E24,G25)} | F25=0.55 | G25=0 {=($H$16+$H$17)*$F25} | H25=0.65 {=SUM($D$24:D25)+SUM($F$24:F25)}
+A26=3 | B26='Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo | D26=0.15 | E26=0 {=($H$16+$H$17)*$D26} | F26=0.15 | G26=0 {=($H$16+$H$17)*$F26} | H26=0.9500000000000001 {=SUM($D$24:D26)+SUM($F$24:F26)}
+B27='Phí Bảo trì\nMaintenance Fee' | D27=0.02 | E27=0 {=IFERROR(D27*$H$16,0)} | H27=0.9700000000000001 {=SUM($D$24:D27)+SUM($F$24:F27)}
+A28='Đợt cuối' | B28='Cấp Giấy Chứng Nhận Quyền sở hữu\nIssuance of the Ownership | F28=0.05 | G28=0 {=($H$16+$H$17)*$F28} | H28=1.02 {=SUM($D$24:D28)+SUM($F$24:F28)}
+A29='TỔNG CỘNG\nTOTAL' | D29=0.27 {=SUM(D24:D28)} | E29=0 {=SUM(E24:E28)} | F29=0.7500000000000001 {=SUM(F24:F28)} | G29=0 {=SUM(G24:G28)}
+A31='Bảng Minh Họa Thông Tin Sản Phẩm này là một phần không tách
+A32='XÁC NHẬN CỦA KHÁCH HÀNG\nCUSTOMER’S CONFIRMATION\n(Ký và gh | F32='XÁC NHẬN CỦA CÔNG TY CỔ PHẦN KINH DOANH NHÀ HV REALTY\nCONF
+A34='Ngày / Date: ……/……/…………' | F34='Ngày / Date: ……/……/…………'
+
+##### PATC đặc biệt_Rổ thường
+B1='#REF!' {=#REF!} | C1='#REF!' {=#REF!} | D1='#REF!' {=#REF!} | E1='#REF!' {=#REF!} | F1='#REF!' {=#REF!} | H1='#REF!' {=#REF!}
+A2='BẢNG MINH HỌA THÔNG TIN SẢN PHẨM\nPRODUCT INFORMATION ILLUS | M2='Early birds' | N2='Mức ưu đãi' | P2='Mua sỉ' | Q2='Mức ưu đãi' | S2='Nhóm Khách' | T2='Mức ưu đãi' | W2='Tháp' | X2='Loại căn' | Y2='Bàn giao' | Z2='Hướng view' | AA2='Diện tích thông thủy' | AB2='Cọc' | AD2='Quốc tịch'
+A3='PATC ĐẶC BIỆT/ SPECIAL FINANCIAL SCHEDULE\nKhông áp dụng ch | M3='GĐ1 \n(trước 31/08)' | N3=0.01 | P3='1 căn\n1 unit' | Q3=0 | S3='TAS' | T3=0.01 | W3=3 | X3='Chọn căn' | Z3='View Sông Giồng Ông Tố' | AB3=0 | AD3='Việt Nam'
+A4='Mã sản phẩm\nType' | B4='Tháp\nTower' | C4='Loại sản phẩm\nType' | D4='Hướng view\nView' | E4='Diện tích thông thủy dự kiến (m²)\nEst. NSA (m²)' | F4='Diện tích tim tường dự kiến (m²)\nEst. GFA (m²)' | G4='Quốc tịch\nNationality' | H4='Giá trị niêm yết chưa bao gồm VAT và PBT\nPublished value e | M4='GĐ2 \n(Từ 01/09-30/09)' | N4=0.005 | P4='Từ 2 căn\nFrom 2 units' | Q4=0.005 | S4='Palm Heights/Palm Residence' | T4=0.01 | W4=4 | X4='1PN' | Z4='View Khu TT Nam Rạch Chiếc' | AB4=100000000 | AD4='Nước ngoài'
+M5='Không áp dụng' | N5=0 | P5='Từ 3 căn\nFrom 3 units' | Q5=0.01 | S5='OCB' | T5=0.01 | X5='2PN thường' | Y5='Hoàn thiện nội thất' | Z5='View Sông Giồng Ông Tố & View Khu TT Nam Rạch Chiếc' | AB5=100000000
+A6='Nội dung ưu đãi (theo Chính sách ưu đãi do Chủ Đầu Tư công  | G6='Mức ưu đãi\nIncentive rate' | H6='Giá trị quy đổi\nExchange Value' | P6='Từ 5 căn\nFrom 5 units' | Q6=0.015 | S6='HVP' | T6=0.01 | V6='    ' | X6='2PN đặc biệt' | Y6='Hoàn thiện nội thất' | AB6=100000000 | AD6='<100 m2' | AE6=236000000 {=(178+58)*10^6}
+A7='ƯU ĐÃI ĐƯỢC CẤN TRỪ TRỰC TIẾP VÀO GIÁ TRỊ NIÊM YẾT (CHƯA BA | D7='Ưu đãi bằng quà tặng (iPhone duo) trị giá 65,000,000 VND\n  | S7='Không áp dụng' | T7=0 | X7='3PN thường' | Y7='Hoàn thiện nội thất' | AB7=100000000 | AD7='>100 m2' | AE7=356000000 {=(268+88)*10^6}
+D8='Theo Phương án tài chính\nAs Financial Scheme' | G8=0.065 | H8=0 {=G8*($H$5-$H$7)} | X8='3PN đặc biệt' | Y8='Hoàn thiện nội thất' | AB8=100000000 | AD8='Không áp dụng' | AE8=0
+D9='Ưu đãi Early Birds\nEarly Birds Program Incentive' | F9='Không áp dụng' | G9=0 {=VLOOKUP(F9,$M$3:$N$5,2,FALSE)} | H9=0 {=G9*($H$5-$H$7)} | X9='Duplex' | Y9='Thô' | AB9=500000000
+D10='Ưu đãi Chương trình Khách hàng đăng ký sỉ (*)\nBulk-Registe | F10='1 căn\n1 unit' | G10=0 {=VLOOKUP(F10,$P$3:$Q$6,2,FALSE)} | H10=0 {=G10*($H$5-$H$7)} | X10='Penthouse' | Y10='Thô' | AB10=1000000000 | AD10='Rổ đặc biệt'
+D11='Ưu đãi Chương trình Khách hàng thân thiết\nLoyalty Customer | F11='Không áp dụng' | G11=0 {=VLOOKUP(F11,$S$3:$T$7,2,FALSE)} | H11=0 {=G11*($H$5-$H$7)} | AD11='Garden < 100m2' | AE11=268000000
+D12='Ưu đãi Chương trình đặc quyền trải nghiệm\n(Áp dụng ngày 05 | F12='Không áp dụng' | G12=None {=IFERROR(H12/$H$5,"")} | H12=0 {=VLOOKUP($F$12,$AD$6:$AE$8,2,FALSE)} | AD12='Garden > 100m2' | AE12=468000000
+D13='Ưu đãi khác (nếu có)\nOthers Incentive (if any)' | H13=0 {=G13*(H5-H7)} | AD13='Penthouse' | AE13=2500000000
+A14='TỔNG ƯU ĐÃI (Chưa bao gồm VAT)\nTOTAL OF INCENTIVES (Not in | G14=0 {=IFERROR(H14/H5,)} | H14=0 {=SUM(H7:H13)} | AD14='Không áp dụng' | AE14=0
+A15='CHI TIẾT GIÁ TRỊ QUY ĐỔI (SAU KHI TRỪ ƯU ĐÃI)\nOFFICIAL EXC
+A16='Giá trị Thuần (chưa bao gồm VAT & PBT)\nNet value (excludin | H16=0 {=H5-H14}
+A17='Thuế VAT\nVAT' | H17=0 {=$H$16*0.1}
+A18='Giá trị chính thức sau khi trừ ưu đãi (bao gồm VAT & chưa g | H18=0 {=H16+H17}
+A19='Đơn giá thuần TB dự kiến/DT tim tường \nNet Value/GFA' | H19=None {=IFERROR(H16/F5,"")}
+A20='Đơn giá TB dự kiến/DT tim tường\nGross Value/GFA' | H20=None {=IFERROR(H18/F5,"")}
+A21='TIẾN ĐỘ TÀI CHÍNH CHI TIẾT\nDETAILED FINANCING SCHEDULE'
+A22='Đợt\nNo.' | B22='Thời gian\nTiming' | E22='Phần trăm\nPercentage' | F22='Giá trị\nValue' | H22='% Lũy kế\nAccumulated'
+A23=1 | B23='Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã | E23=0.05 | F23=0 {=ROUNDDOWN(H5*1.1*$E23,-6)} | H23=0.05 {=SUM($E$23:E23)}
+A24=2 {=MAX($A$23:A23)+1} | B24='Ký Hợp đồng mua bán (HĐMB)\nSign the Sales and Purchase Agr | E24=0.05 | F24=0 {=H24*(H16+H17)-SUM(F23:G23)} | H24=0.1 {=SUM($E$23:E24)}
+A25=3 {=MAX($A$23:A24)+1} | B25='Trong vòng 3 tháng kể từ ngày ký HĐMB\nWithin 3 months from | E25=0.1 | F25=0 {=($H$16+$H$17)*$E25} | H25=0.2 {=SUM($E$23:E25)}
+A26=4 {=MAX($A$23:A25)+1} | B26='Trong vòng 6 tháng kể từ ngày đến hạn của Đợt thứ 3\nWithin | E26=0.1 | F26=0 {=($H$16+$H$17)*$E26} | H26=0.30000000000000004 {=SUM($E$23:E26)}
+A27=5 | B27='Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo | E27=0.65 | F27=0 {=($H$16+$H$17)*$E27} | H27=0.9500000000000001 {=SUM($E$23:E27)}
+B28='Phí Bảo trì\nMaintenance Fee' | E28=0.02 | F28=0 {=IFERROR(E28*H16,0)} | H28=0.9700000000000001 {=SUM($E$23:E28)}
+A29='Đợt cuối' | B29='Cấp Giấy Chứng Nhận Quyền sở hữu\nIssuance of the Ownership | E29=0.05 | F29=0 {=($H$16+$H$17)*$E29} | H29=1.02 {=SUM($E$23:E29)}
+A30='TỔNG CỘNG\nTOTAL' | E30=1.02 {=SUM(E23:E29)} | F30=0 {=SUM(F23:G29)}
+A32='Bảng Minh Họa Thông Tin Sản Phẩm này là một phần không tách
+A33='XÁC NHẬN CỦA KHÁCH HÀNG\nCUSTOMER’S CONFIRMATION\n(Ký và gh | F33='XÁC NHẬN CỦA CÔNG TY CỔ PHẦN KINH DOANH NHÀ HV REALTY\nCONF
+A35='Ngày / Date: ……/……/…………' | F35='Ngày / Date: ……/……/…………'
+
+##### PATC nhanh_Rổ thường
+B1='#REF!' {=#REF!} | C1='#REF!' {=#REF!} | D1='#REF!' {=#REF!} | E1='#REF!' {=#REF!} | F1='#REF!' {=#REF!} | H1=8
+A2='BẢNG MINH HỌA THÔNG TIN SẢN PHẨM\nPRODUCT INFORMATION ILLUS | M2='Early birds' | N2='Mức ưu đãi' | P2='Mua sỉ' | Q2='Mức ưu đãi' | S2='Nhóm Khách' | T2='Mức ưu đãi' | W2='Tháp' | X2='Loại căn' | Y2='Bàn giao' | Z2='Hướng view' | AA2='Diện tích thông thủy' | AB2='Cọc' | AD2='Quốc tịch'
+A3='PATC NHANH/ ACCELERATED FINANCE PLAN\nKhông áp dụng cho căn | M3='GĐ1 \n(trước 31/08)' | N3=0.01 | P3='1 căn\n1 unit' | Q3=0 | S3='TAS' | T3=0.01 | W3=3 | X3='Chọn căn' | Z3='View Sông Giồng Ông Tố' | AB3=0 | AD3='Việt Nam'
+A4='Mã sản phẩm\nType' | B4='Tháp\nTower' | C4='Loại sản phẩm\nType' | D4='Hướng view\nView' | E4='Diện tích thông thủy dự kiến (m²)\nEst. NSA (m²)' | F4='Diện tích tim tường dự kiến (m²)\nEst. GFA (m²)' | G4='Quốc tịch\nNationality' | H4='Giá trị niêm yết chưa bao gồm VAT và PBT\nPublished value e | M4='GĐ2 \n(Từ 01/09-30/09)' | N4=0.005 | P4='Từ 2 căn\nFrom 2 units' | Q4=0.005 | S4='Palm Heights/Palm Residence' | T4=0.01 | W4=4 | X4='1PN' | Z4='View Khu TT Nam Rạch Chiếc' | AB4=100000000 | AD4='Nước ngoài'
+M5='Không áp dụng' | N5=0 | P5='Từ 3 căn\nFrom 3 units' | Q5=0.01 | S5='OCB' | T5=0.01 | X5='2PN thường' | Y5='Hoàn thiện nội thất' | AB5=100000000
+A6='Nội dung ưu đãi (theo Chính sách ưu đãi do Chủ Đầu Tư công  | G6='Mức ưu đãi\nIncentive rate' | H6='Giá trị quy đổi\nExchange Value' | P6='Từ 5 căn\nFrom 5 units' | Q6=0.015 | S6='HVP' | T6=0.01 | V6='    ' | X6='2PN đặc biệt' | Y6='Hoàn thiện nội thất' | AB6=100000000 | AD6='<100 m2' | AE6=236000000 {=(178+58)*10^6}
+A7='ƯU ĐÃI ĐƯỢC CẤN TRỪ TRỰC TIẾP VÀO GIÁ TRỊ NIÊM YẾT (CHƯA BA | D7='Ưu đãi bằng quà tặng (iPhone duo) trị giá 65,000,000 VND\n  | S7='Không áp dụng' | T7=0 | X7='3PN thường' | Y7='Hoàn thiện nội thất' | AB7=100000000 | AD7='>100 m2' | AE7=356000000 {=(268+88)*10^6}
+D8='Theo Phương án tài chính\nAs Financial Scheme' | G8=0.13 | H8=0 {=G8*($H$5-$H$7)} | X8='3PN đặc biệt' | Y8='Hoàn thiện nội thất' | AB8=100000000 | AD8='Không áp dụng' | AE8=0
+D9='Ưu đãi Early Birds\nEarly Birds Program Incentive' | F9='Không áp dụng' | G9=0 {=VLOOKUP(F9,$M$3:$N$5,2,FALSE)} | H9=0 {=G9*($H$5-$H$7)} | X9='Duplex' | Y9='Thô' | AB9=500000000
+D10='Ưu đãi Chương trình Khách hàng đăng ký sỉ (*)\nBulk-Registe | F10='1 căn\n1 unit' | G10=0 {=VLOOKUP(F10,$P$3:$Q$6,2,FALSE)} | H10=0 {=G10*($H$5-$H$7)} | X10='Penthouse' | Y10='Thô' | AB10=1000000000 | AD10='Rổ đặc biệt'
+D11='Ưu đãi Chương trình Khách hàng thân thiết\nLoyalty Customer | F11='Không áp dụng' | G11=0 {=VLOOKUP(F11,$S$3:$T$7,2,FALSE)} | H11=0 {=G11*($H$5-$H$7)} | AD11='Garden < 100m2' | AE11=268000000
+D12='Ưu đãi Chương trình đặc quyền trải nghiệm\n(Áp dụng ngày 05 | F12='Không áp dụng' | G12=None {=IFERROR(H12/$H$5,"")} | H12=0 {=VLOOKUP($F$12,$AD$6:$AE$8,2,FALSE)} | AD12='Garden > 100m2' | AE12=468000000
+D13='Ưu đãi khác (nếu có)\nOthers Incentive (if any)' | H13=0 {=G13*(H5-H7)} | AD13='Penthouse' | AE13=2500000000
+A14='TỔNG ƯU ĐÃI (Chưa bao gồm VAT)\nTOTAL OF INCENTIVES (Not in | G14=0 {=IFERROR(H14/H5,)} | H14=0 {=SUM(H7:H13)} | AD14='Không áp dụng' | AE14=0
+A15='CHI TIẾT GIÁ TRỊ QUY ĐỔI (SAU KHI TRỪ ƯU ĐÃI)\nOFFICIAL EXC
+A16='Giá trị Thuần (chưa bao gồm VAT & PBT)\nNet value (excludin | H16=0 {=H5-H14}
+A17='Thuế VAT\nVAT' | H17=0 {=ROUND($H$16*0.1,0)}
+A18='Giá trị chính thức sau khi trừ ưu đãi (bao gồm VAT & chưa g | H18=0 {=H16+H17}
+A19='Đơn giá thuần TB dự kiến/DT tim tường \nNet Value/GFA' | H19=None {=IFERROR(H16/F5,"")}
+A20='Đơn giá TB dự kiến/DT tim tường\nGross Value/GFA' | H20=None {=IFERROR(H18/F5,"")}
+A21='TIẾN ĐỘ TÀI CHÍNH CHI TIẾT\nDETAILED FINANCING SCHEDULE'
+A22='Đợt\nNo.' | B22='Thời gian\nTiming' | E22='Phần trăm\nPercentage' | F22='Giá trị\nValue' | H22='% Lũy kế\nAccumulated'
+A23=1 | B23='Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã | E23=0.05 | F23=0 {=ROUNDDOWN((H5*1.1)*$E23,-6)} | H23=0.05 {=SUM($E$23:E23)}
+A24=2 {=MAX($A$23:A23)+1} | B24='Ký Hợp đồng mua bán (HĐMB)\nSign the Sales and Purchase Agr | E24=0.65 | F24=0 {=H24*(H16+H17)-SUM(F23:G23)} | H24=0.7000000000000001 {=SUM($E$23:E24)}
+A25=3 | B25='Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo | E25=0.25 | F25=0 {=($H$16+$H$17)*$E25} | H25=0.9500000000000001 {=SUM($E$23:E25)}
+B26='Phí Bảo trì\nMaintenance Fee' | E26=0.02 | F26=0 {=IFERROR(E26*$H$16,0)} | H26=0.9700000000000001 {=SUM($E$23:E26)}
+A27='Đợt cuối' | B27='Cấp Giấy Chứng Nhận Quyền sở hữu\nIssuance of the Ownership | E27=0.05 | F27=0 {=($H$16+$H$17)*$E27} | H27=1.02 {=SUM($E$23:E27)}
+A28='TỔNG CỘNG\nTOTAL' | E28=1.02 {=SUM(E23:E27)} | F28=0 {=SUM(F23:G27)}
+A30='Bảng Minh Họa Thông Tin Sản Phẩm này là một phần không tách
+A31='XÁC NHẬN CỦA KHÁCH HÀNG\nCUSTOMER’S CONFIRMATION\n(Ký và gh | F31='XÁC NHẬN CỦA CÔNG TY CỔ PHẦN KINH DOANH NHÀ HV REALTY\nCONF
+A33='Ngày / Date: ……/……/…………' | F33='Ngày / Date: ……/……/…………'
+
+##### PATC đặc biệt_Rổ đặc biệt
+B1='#REF!' {=#REF!} | C1='#REF!' {=#REF!} | D1='#REF!' {=#REF!} | E1='#REF!' {=#REF!} | F1='#REF!' {=#REF!} | H1='#REF!' {=#REF!}
+A2='BẢNG MINH HỌA THÔNG TIN SẢN PHẨM\nPRODUCT INFORMATION ILLUS | M2='Early birds' | N2='Mức ưu đãi' | P2='Mua sỉ' | Q2='Mức ưu đãi' | S2='Nhóm Khách' | T2='Mức ưu đãi' | W2='Tháp' | X2='Loại căn' | Y2='Bàn giao' | Z2='Hướng view' | AA2='Diện tích thông thủy' | AB2='Cọc' | AD2='Quốc tịch'
+A3='PATC ĐẶC BIỆT/ SPECIAL FINANCIAL SCHEDULE\nChỉ áp dụng cho  | M3='Áp dụng' | N3=0.01 | P3='1 căn\n1 unit' | Q3=0 | S3='TAS' | T3=0.01 | W3=3 | X3='Chọn căn' | Z3='View Sông Giồng Ông Tố' | AB3=0 | AD3='Việt Nam'
+A4='Mã sản phẩm\nType' | B4='Tháp\nTower' | C4='Loại sản phẩm\nType' | D4='Hướng view\nView' | E4='Diện tích thông thủy dự kiến (m²)\nEst. NSA (m²)' | F4='Diện tích tim tường dự kiến (m²)\nEst. GFA (m²)' | G4='Quốc tịch\nNationality' | H4='Giá trị niêm yết chưa bao gồm VAT và PBT\nPublished value e | M4='Không áp dụng' | N4=0 | P4='Từ 2 căn\nFrom 2 units' | Q4=0.005 | S4='Palm Heights/Palm Residence' | T4=0.01 | W4=4 | X4='1PN' | Z4='View Khu TT Nam Rạch Chiếc' | AB4=100000000 | AD4='Nước ngoài'
+P5='Từ 3 căn\nFrom 3 units' | Q5=0.01 | S5='OCB' | T5=0.01 | X5='2PN thường' | Y5='Hoàn thiện nội thất' | Z5='View Sông Giồng Ông Tố & View Khu TT Nam Rạch Chiếc' | AB5=100000000
+A6='Nội dung ưu đãi (theo Chính sách ưu đãi do Chủ Đầu Tư công  | G6='Mức ưu đãi\nIncentive rate' | H6='Giá trị quy đổi\nExchange Value' | P6='Từ 5 căn\nFrom 5 units' | Q6=0.015 | S6='HVP' | T6=0.01 | V6='    ' | X6='2PN đặc biệt' | Y6='Hoàn thiện nội thất' | AB6=100000000
+A7='ƯU ĐÃI ĐƯỢC CẤN TRỪ TRỰC TIẾP VÀO GIÁ TRỊ NIÊM YẾT (CHƯA BA | D7='Ưu đãi bằng quà tặng (iPhone duo) trị giá 65,000,000 VND\n  | S7='Không áp dụng' | T7=0 | X7='3PN thường' | Y7='Hoàn thiện nội thất' | AB7=100000000 | AD7='Rổ đặc biệt'
+D8='Theo Phương án tài chính\nAs Financial Scheme' | G8=0.065 | H8=0 {=G8*($H$5-$H$7)} | X8='3PN đặc biệt' | Y8='Hoàn thiện nội thất' | AB8=100000000 | AD8='Garden < 100m2' | AE8=268000000
+D9='Ưu đãi Early Birds\nEarly Birds Program Incentive' | F9='Không áp dụng' | G9=0 {=VLOOKUP(F9,$M$3:$N$4,2,FALSE)} | H9=0 {=G9*($H$5-$H$7)} | X9='Duplex' | Y9='Thô' | AB9=500000000 | AD9='Garden > 100m2' | AE9=468000000
+D10='Ưu đãi Chương trình Khách hàng đăng ký sỉ (*)\nBulk-Registe | F10='1 căn\n1 unit' | G10=0 {=VLOOKUP(F10,$P$3:$Q$6,2,FALSE)} | H10=0 {=G10*($H$5-$H$7)} | X10='Penthouse' | Y10='Thô' | AB10=1000000000 | AD10='Penthouse' | AE10=2500000000
+D11='Ưu đãi Chương trình Khách hàng thân thiết\nLoyalty Customer | F11='Không áp dụng' | G11=0 {=VLOOKUP(F11,$S$3:$T$7,2,FALSE)} | H11=0 {=G11*($H$5-$H$7)} | AD11='Không áp dụng' | AE11=0
+D12='Ưu đãi Chương trình đặc quyền trải nghiệm\nExclusive Experi | F12='Không áp dụng' | G12=None {=IFERROR(H12/$H$5,"")} | H12=0 {=VLOOKUP($F$12,$AD$8:$AE$11,2,FALSE)}
+D13='Ưu đãi khác (nếu có)\nOthers Incentive (if any)' | H13=0 {=G13*(H5-H7)}
+A14='TỔNG ƯU ĐÃI (Chưa bao gồm VAT)\nTOTAL OF INCENTIVES (Not in | G14=0 {=IFERROR(H14/H5,)} | H14=0 {=SUM(H7:H13)}
+A15='CHI TIẾT GIÁ TRỊ QUY ĐỔI (SAU KHI TRỪ ƯU ĐÃI)\nOFFICIAL EXC
+A16='Giá trị Thuần (chưa bao gồm VAT & PBT)\nNet value (excludin | H16=0 {=H5-H14}
+A17='Thuế VAT\nVAT' | H17=0 {=$H$16*0.1}
+A18='Giá trị chính thức sau khi trừ ưu đãi (bao gồm VAT & chưa g | H18=0 {=H16+H17}
+A19='Đơn giá thuần TB dự kiến/DT tim tường \nNet Value/GFA' | H19=None {=IFERROR(H16/F5,"")}
+A20='Đơn giá TB dự kiến/DT tim tường\nGross Value/GFA' | H20=None {=IFERROR(H18/F5,"")}
+A21='TIẾN ĐỘ TÀI CHÍNH CHI TIẾT\nDETAILED FINANCING SCHEDULE'
+A22='Đợt\nNo.' | B22='Thời gian\nTiming' | E22='Phần trăm\nPercentage' | F22='Giá trị\nValue' | H22='% Lũy kế\nAccumulated'
+A23=1 | B23='Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã | E23=0.05 | F23=0 {=ROUNDDOWN(H5*1.1*$E23,-6)} | H23=0.05 {=SUM($E$23:E23)}
+A24=2 {=MAX($A$23:A23)+1} | B24='Ký Hợp đồng mua bán (HĐMB)\nSign the Sales and Purchase Agr | E24=0.05 | F24=0 {=H24*(H16+H17)-SUM(F23:G23)} | H24=0.1 {=SUM($E$23:E24)}
+A25=3 {=MAX($A$23:A24)+1} | B25='Trong vòng 3 tháng kể từ ngày ký HĐMB\nWithin 3 months from | E25=0.05 | F25=0 {=($H$16+$H$17)*$E25} | H25=0.15000000000000002 {=SUM($E$23:E25)}
+A26=4 | B26='Trong vòng 6 tháng kể từ ngày đến hạn của Đợt thứ 3\nWithin | E26=0.05 | F26=0 {=($H$16+$H$17)*$E26} | H26=0.2 {=SUM($E$23:E26)}
+A27=5 | B27='Trong vòng 6 tháng kể từ ngày đến hạn của Đợt thứ 4\nWithin | E27=0.05 | F27=0 {=($H$16+$H$17)*$E27} | H27=0.25 {=SUM($E$23:E27)}
+A28=6 | B28='Trong vòng 6 tháng kể từ ngày đến hạn của Đợt thứ 5\nWithin | E28=0.05 | F28=0 {=($H$16+$H$17)*$E28} | H28=0.3 {=SUM($E$23:E28)}
+A29=7 | B29='Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo | E29=0.65 | F29=0 {=($H$16+$H$17)*$E29} | H29=0.95 {=SUM($E$23:E29)}
+B30='Phí Bảo trì\nMaintenance Fee' | E30=0.02 | F30=0 {=IFERROR(E30*H16,0)} | H30=0.97 {=SUM($E$23:E30)}
+A31='Đợt cuối' | B31='Cấp Giấy Chứng Nhận Quyền sở hữu\nIssuance of the Ownership | E31=0.05 | F31=0 {=($H$16+$H$17)*$E31} | H31=1.02 {=SUM($E$23:E31)}
+A32='TỔNG CỘNG\nTOTAL' | E32=1.02 {=SUM(E23:E31)} | F32=0 {=SUM(F23:G31)}
+A34='Bảng Minh Họa Thông Tin Sản Phẩm này là một phần không tách
+A35='XÁC NHẬN CỦA KHÁCH HÀNG\nCUSTOMER’S CONFIRMATION\n(Ký và gh | F35='XÁC NHẬN CỦA CÔNG TY CỔ PHẦN KINH DOANH NHÀ HV REALTY\nCONF
+A37='Ngày / Date: ……/……/…………' | F37='Ngày / Date: ……/……/…………'
+
+##### PATC nhanh 1_Rổ đặc biệt
+B1='#REF!' {=#REF!} | C1='#REF!' {=#REF!} | D1='#REF!' {=#REF!} | E1='#REF!' {=#REF!} | F1='#REF!' {=#REF!} | H1=8
+A2='BẢNG MINH HỌA THÔNG TIN SẢN PHẨM\nPRODUCT INFORMATION ILLUS | M2='Early birds' | N2='Mức ưu đãi' | P2='Mua sỉ' | Q2='Mức ưu đãi' | S2='Nhóm Khách' | T2='Mức ưu đãi' | W2='Tháp' | X2='Loại căn' | Y2='Bàn giao' | Z2='Hướng view' | AA2='Diện tích thông thủy' | AB2='Cọc' | AD2='Quốc tịch'
+A3='PATC NHANH 1/ ACCELERATED FINANCE PLAN NO. 1\nChỉ áp dụng c | M3='Áp dụng' | N3=0.01 | P3='1 căn\n1 unit' | Q3=0 | S3='TAS' | T3=0.01 | W3=3 | X3='Chọn căn' | Z3='View Sông Giồng Ông Tố' | AB3=0 | AD3='Việt Nam'
+A4='Mã sản phẩm\nType' | B4='Tháp\nTower' | C4='Loại sản phẩm\nType' | D4='Hướng view\nView' | E4='Diện tích thông thủy dự kiến (m²)\nEst. NSA (m²)' | F4='Diện tích tim tường dự kiến (m²)\nEst. GFA (m²)' | G4='Quốc tịch\nNationality' | H4='Giá trị niêm yết chưa bao gồm VAT và PBT\nPublished value e | M4='Không áp dụng' | N4=0 | P4='Từ 2 căn\nFrom 2 units' | Q4=0.005 | S4='Palm Heights/Palm Residence' | T4=0.01 | W4=4 | X4='1PN' | Z4='View Khu TT Nam Rạch Chiếc' | AB4=100000000 | AD4='Nước ngoài'
+P5='Từ 3 căn\nFrom 3 units' | Q5=0.01 | S5='OCB' | T5=0.01 | X5='2PN thường' | Y5='Hoàn thiện nội thất' | AB5=100000000
+A6='Nội dung ưu đãi (theo Chính sách ưu đãi do Chủ Đầu Tư công  | G6='Mức ưu đãi\nIncentive rate' | H6='Giá trị quy đổi\nExchange Value' | P6='Từ 5 căn\nFrom 5 units' | Q6=0.015 | S6='HVP' | T6=0.01 | V6='    ' | X6='2PN đặc biệt' | Y6='Hoàn thiện nội thất' | AB6=100000000
+A7='ƯU ĐÃI ĐƯỢC CẤN TRỪ TRỰC TIẾP VÀO GIÁ TRỊ NIÊM YẾT (CHƯA BA | D7='Ưu đãi bằng quà tặng (iPhone duo) trị giá 65,000,000 VND\n  | S7='Không áp dụng' | T7=0 | X7='3PN thường' | Y7='Hoàn thiện nội thất' | AB7=100000000 | AD7='Rổ đặc biệt'
+D8='Theo Phương án tài chính\nAs Financial Scheme' | G8=0.13 | H8=0 {=G8*($H$5-$H$7)} | X8='3PN đặc biệt' | Y8='Hoàn thiện nội thất' | AB8=100000000 | AD8='Garden < 100m2' | AE8=268000000
+D9='Ưu đãi Early Birds\nEarly Birds Program Incentive' | F9='Không áp dụng' | G9=0 {=VLOOKUP(F9,$M$3:$N$4,2,FALSE)} | H9=0 {=G9*($H$5-$H$7)} | X9='Duplex' | Y9='Thô' | AB9=500000000 | AD9='Garden > 100m2' | AE9=468000000
+D10='Ưu đãi Chương trình Khách hàng đăng ký sỉ (*)\nBulk-Registe | F10='1 căn\n1 unit' | G10=0 {=VLOOKUP(F10,$P$3:$Q$6,2,FALSE)} | H10=0 {=G10*($H$5-$H$7)} | X10='Penthouse' | Y10='Thô' | AB10=1000000000 | AD10='Penthouse' | AE10=2500000000
+D11='Ưu đãi Chương trình Khách hàng thân thiết\nLoyalty Customer | F11='Không áp dụng' | G11=0 {=VLOOKUP(F11,$S$3:$T$7,2,FALSE)} | H11=0 {=G11*($H$5-$H$7)} | AD11='Không áp dụng' | AE11=0
+D12='Ưu đãi Chương trình đặc quyền trải nghiệm\nExclusive Experi | F12='Không áp dụng' | G12=None {=IFERROR(H12/$H$5,"")} | H12=0 {=VLOOKUP($F$12,$AD$8:$AE$11,2,FALSE)}
+D13='Ưu đãi khác (nếu có)\nOthers Incentive (if any)' | H13=0 {=G13*(H5-H7)}
+A14='TỔNG ƯU ĐÃI (Chưa bao gồm VAT)\nTOTAL OF INCENTIVES (Not in | G14=0 {=IFERROR(H14/H5,)} | H14=0 {=SUM(H7:H13)}
+A15='CHI TIẾT GIÁ TRỊ QUY ĐỔI (SAU KHI TRỪ ƯU ĐÃI)\nOFFICIAL EXC
+A16='Giá trị Thuần (chưa bao gồm VAT & PBT)\nNet value (excludin | H16=0 {=H5-H14}
+A17='Thuế VAT\nVAT' | H17=0 {=ROUND($H$16*0.1,0)}
+A18='Giá trị chính thức sau khi trừ ưu đãi (bao gồm VAT & chưa g | H18=0 {=H16+H17}
+A19='Đơn giá thuần TB dự kiến/DT tim tường \nNet Value/GFA' | H19=None {=IFERROR(H16/F5,"")}
+A20='Đơn giá TB dự kiến/DT tim tường\nGross Value/GFA' | H20=None {=IFERROR(H18/F5,"")}
+A21='TIẾN ĐỘ TÀI CHÍNH CHI TIẾT\nDETAILED FINANCING SCHEDULE'
+A22='Đợt\nNo.' | B22='Thời gian\nTiming' | E22='Phần trăm\nPercentage' | F22='Giá trị\nValue' | H22='% Lũy kế\nAccumulated'
+A23=1 | B23='Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã | E23=0.05 | F23=0 {=ROUNDDOWN((H5*1.1)*$E23,-6)} | H23=0.05 {=SUM($E$23:E23)}
+A24=2 {=MAX($A$23:A23)+1} | B24='Ký Hợp đồng mua bán (HĐMB)\nSign the Sales and Purchase Agr | E24=0.45 | F24=0 {=H24*(H16+H17)-SUM(F23:G23)} | H24=0.5 {=SUM($E$23:E24)}
+A25=3 | B25='Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo | E25=0.45 | F25=0 {=($H$16+$H$17)*$E25} | H25=0.95 {=SUM($E$23:E25)}
+B26='Phí Bảo trì\nMaintenance Fee' | E26=0.02 | F26=0 {=IFERROR(E26*$H$16,0)} | H26=0.97 {=SUM($E$23:E26)}
+A27='Đợt cuối' | B27='Cấp Giấy Chứng Nhận Quyền sở hữu\nIssuance of the Ownership | E27=0.05 | F27=0 {=($H$16+$H$17)*$E27} | H27=1.02 {=SUM($E$23:E27)}
+A28='TỔNG CỘNG\nTOTAL' | E28=1.02 {=SUM(E23:E27)} | F28=0 {=SUM(F23:G27)}
+A30='Bảng Minh Họa Thông Tin Sản Phẩm này là một phần không tách
+A31='XÁC NHẬN CỦA KHÁCH HÀNG\nCUSTOMER’S CONFIRMATION\n(Ký và gh | F31='XÁC NHẬN CỦA CÔNG TY CỔ PHẦN KINH DOANH NHÀ HV REALTY\nCONF
+A33='Ngày / Date: ……/……/…………' | F33='Ngày / Date: ……/……/…………'
+
+##### PATC nhanh 2_Rổ đặc biệt
+B1='#REF!' {=#REF!} | C1='#REF!' {=#REF!} | D1='#REF!' {=#REF!} | E1='#REF!' {=#REF!} | F1='#REF!' {=#REF!} | H1=8
+A2='BẢNG MINH HỌA THÔNG TIN SẢN PHẨM\nPRODUCT INFORMATION ILLUS | M2='Early birds' | N2='Mức ưu đãi' | P2='Mua sỉ' | Q2='Mức ưu đãi' | S2='Nhóm Khách' | T2='Mức ưu đãi' | W2='Tháp' | X2='Loại căn' | Y2='Bàn giao' | Z2='Hướng view' | AA2='Diện tích thông thủy' | AB2='Cọc' | AD2='Quốc tịch'
+A3='PATC NHANH 2/ ACCELERATED FINANCE PLAN NO. 2\nChỉ áp dụng c | M3='Áp dụng' | N3=0.01 | P3='1 căn\n1 unit' | Q3=0 | S3='TAS' | T3=0.01 | W3=3 | X3='Chọn căn' | Z3='View Sông Giồng Ông Tố' | AB3=0 | AD3='Việt Nam'
+A4='Mã sản phẩm\nType' | B4='Tháp\nTower' | C4='Loại sản phẩm\nType' | D4='Hướng view\nView' | E4='Diện tích thông thủy dự kiến (m²)\nEst. NSA (m²)' | F4='Diện tích tim tường dự kiến (m²)\nEst. GFA (m²)' | G4='Quốc tịch\nNationality' | H4='Giá trị niêm yết chưa bao gồm VAT và PBT\nPublished value e | M4='Không áp dụng' | N4=0 | P4='Từ 2 căn\nFrom 2 units' | Q4=0.005 | S4='Palm Heights/Palm Residence' | T4=0.01 | W4=4 | X4='1PN' | Z4='View Khu TT Nam Rạch Chiếc' | AB4=100000000 | AD4='Nước ngoài'
+P5='Từ 3 căn\nFrom 3 units' | Q5=0.01 | S5='OCB' | T5=0.01 | X5='2PN thường' | Y5='Hoàn thiện nội thất' | AB5=100000000
+A6='Nội dung ưu đãi (theo Chính sách ưu đãi do Chủ Đầu Tư công  | G6='Mức ưu đãi\nIncentive rate' | H6='Giá trị quy đổi\nExchange Value' | P6='Từ 5 căn\nFrom 5 units' | Q6=0.015 | S6='HVP' | T6=0.01 | V6='    ' | X6='2PN đặc biệt' | Y6='Hoàn thiện nội thất' | AB6=100000000
+A7='ƯU ĐÃI ĐƯỢC CẤN TRỪ TRỰC TIẾP VÀO GIÁ TRỊ NIÊM YẾT (CHƯA BA | D7='Ưu đãi bằng quà tặng (iPhone duo) trị giá 65,000,000 VND\n  | S7='Không áp dụng' | T7=0 | X7='3PN thường' | Y7='Hoàn thiện nội thất' | AB7=100000000 | AD7='Rổ đặc biệt'
+D8='Theo Phương án tài chính\nAs Financial Scheme' | G8=0.15 | H8=0 {=G8*($H$5-$H$7)} | X8='3PN đặc biệt' | Y8='Hoàn thiện nội thất' | AB8=100000000 | AD8='Garden < 100m2' | AE8=268000000
+D9='Ưu đãi Early Birds\nEarly Birds Program Incentive' | F9='Không áp dụng' | G9=0 {=VLOOKUP(F9,$M$3:$N$4,2,FALSE)} | H9=0 {=G9*($H$5-$H$7)} | X9='Duplex' | Y9='Thô' | AB9=500000000 | AD9='Garden > 100m2' | AE9=468000000
+D10='Ưu đãi Chương trình Khách hàng đăng ký sỉ (*)\nBulk-Registe | F10='1 căn\n1 unit' | G10=0 {=VLOOKUP(F10,$P$3:$Q$6,2,FALSE)} | H10=0 {=G10*($H$5-$H$7)} | X10='Penthouse' | Y10='Thô' | AB10=1000000000 | AD10='Penthouse' | AE10=2500000000
+D11='Ưu đãi Chương trình Khách hàng thân thiết\nLoyalty Customer | F11='Không áp dụng' | G11=0 {=VLOOKUP(F11,$S$3:$T$7,2,FALSE)} | H11=0 {=G11*($H$5-$H$7)} | AD11='Không áp dụng' | AE11=0
+D12='Ưu đãi Chương trình đặc quyền trải nghiệm (dành cho Rổ hàng | F12='Không áp dụng' | G12=None {=IFERROR(H12/$H$5,"")} | H12=0 {=VLOOKUP($F$12,$AD$8:$AE$11,2,FALSE)}
+D13='Ưu đãi khác (nếu có)\nOthers Incentive (if any)' | H13=0 {=G13*(H5-H7)}
+A14='TỔNG ƯU ĐÃI (Chưa bao gồm VAT)\nTOTAL OF INCENTIVES (Not in | G14=0 {=IFERROR(H14/H5,)} | H14=0 {=SUM(H7:H13)}
+A15='CHI TIẾT GIÁ TRỊ QUY ĐỔI (SAU KHI TRỪ ƯU ĐÃI)\nOFFICIAL EXC
+A16='Giá trị Thuần (chưa bao gồm VAT & PBT)\nNet value (excludin | H16=0 {=H5-H14}
+A17='Thuế VAT\nVAT' | H17=0 {=ROUND($H$16*0.1,0)}
+A18='Giá trị chính thức sau khi trừ ưu đãi (bao gồm VAT & chưa g | H18=0 {=H16+H17}
+A19='Đơn giá thuần TB dự kiến/DT tim tường \nNet Value/GFA' | H19=None {=IFERROR(H16/F5,"")}
+A20='Đơn giá TB dự kiến/DT tim tường\nGross Value/GFA' | H20=None {=IFERROR(H18/F5,"")}
+A21='TIẾN ĐỘ TÀI CHÍNH CHI TIẾT\nDETAILED FINANCING SCHEDULE'
+A22='Đợt\nNo.' | B22='Thời gian\nTiming' | E22='Phần trăm\nPercentage' | F22='Giá trị\nValue' | H22='% Lũy kế\nAccumulated'
+A23=1 | B23='Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã | E23=0.05 | F23=0 {=ROUNDDOWN((H5*1.1)*$E23,-6)} | H23=0.05 {=SUM($E$23:E23)}
+A24=2 {=MAX($A$23:A23)+1} | B24='Ký Hợp đồng mua bán (HĐMB)\nSign the Sales and Purchase Agr | E24=0.65 | F24=0 {=H24*(H16+H17)-SUM(F23:G23)} | H24=0.7000000000000001 {=SUM($E$23:E24)}
+A25=3 | B25='Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo | E25=0.25 | F25=0 {=($H$16+$H$17)*$E25} | H25=0.9500000000000001 {=SUM($E$23:E25)}
+B26='Phí Bảo trì\nMaintenance Fee' | E26=0.02 | F26=0 {=IFERROR(E26*$H$16,0)} | H26=0.9700000000000001 {=SUM($E$23:E26)}
+A27='Đợt cuối' | B27='Cấp Giấy Chứng Nhận Quyền sở hữu\nIssuance of the Ownership | E27=0.05 | F27=0 {=($H$16+$H$17)*$E27} | H27=1.02 {=SUM($E$23:E27)}
+A28='TỔNG CỘNG\nTOTAL' | E28=1.02 {=SUM(E23:E27)} | F28=0 {=SUM(F23:G27)}
+A30='Bảng Minh Họa Thông Tin Sản Phẩm này là một phần không tách
+A31='XÁC NHẬN CỦA KHÁCH HÀNG\nCUSTOMER’S CONFIRMATION\n(Ký và gh | F31='XÁC NHẬN CỦA CÔNG TY CỔ PHẦN KINH DOANH NHÀ HV REALTY\nCONF
+A33='Ngày / Date: ……/……/…………' | F33='Ngày / Date: ……/……/…………'

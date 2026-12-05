@@ -1,0 +1,605 @@
+{
+  "version": "261112",
+  "sourceDate": "12/11/2026",
+  "vat": 0.1,
+  "maintenance": 0.02,
+  "priceSource": "list-before-incentives",
+  "limitedScope": "duplex-penthouse",
+  "plans": [
+    {
+      "id": "vbtt",
+      "name": "Văn bản thỏa thuận",
+      "sourceSheet": "VBTT",
+      "discount": 0,
+      "limited": false,
+      "regularOnly": false,
+      "loan": false,
+      "initialOnly": true,
+      "otherAllowed": true,
+      "roundVat": true,
+      "early": [
+        {
+          "label": "GĐ1  (trước 31/08)",
+          "rate": 0.01
+        },
+        {
+          "label": "GĐ2  (Từ 01/09-30/09)",
+          "rate": 0.005
+        },
+        {
+          "label": "Không áp dụng",
+          "rate": 0
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã bao gồm Phí Đăng ký)",
+          "kind": "deposit",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 15
+        }
+      ]
+    },
+    {
+      "id": "standard",
+      "name": "PATC chuẩn",
+      "sourceSheet": "PATC chuẩn_Toàn bộ",
+      "discount": 0.11,
+      "limited": false,
+      "regularOnly": false,
+      "loan": false,
+      "initialOnly": false,
+      "otherAllowed": true,
+      "roundVat": true,
+      "early": [
+        {
+          "label": "GĐ1  (trước 31/08)",
+          "rate": 0.01
+        },
+        {
+          "label": "GĐ2  (Từ 01/09-30/09)",
+          "rate": 0.005
+        },
+        {
+          "label": "Không áp dụng",
+          "rate": 0
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã bao gồm Phí Đăng ký)",
+          "kind": "deposit",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 22
+        },
+        {
+          "label": "Ký Hợp đồng mua bán (HĐMB)",
+          "kind": "adjust",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 23
+        },
+        {
+          "label": "Trong vòng 3 tháng kể từ ngày ký HĐMB",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 24
+        },
+        {
+          "label": "Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 3",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 25
+        },
+        {
+          "label": "Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 4",
+          "kind": "normal",
+          "cust": 0.1,
+          "bank": 0,
+          "sourceRow": 26
+        },
+        {
+          "label": "Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 5",
+          "kind": "normal",
+          "cust": 0.1,
+          "bank": 0,
+          "sourceRow": 27
+        },
+        {
+          "label": "Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 6",
+          "kind": "normal",
+          "cust": 0.1,
+          "bank": 0,
+          "sourceRow": 28
+        },
+        {
+          "label": "Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 7",
+          "kind": "normal",
+          "cust": 0.1,
+          "bank": 0,
+          "sourceRow": 29
+        },
+        {
+          "label": "Trong vòng 3 tháng kể từ ngày đến hạn của Đợt thứ 8",
+          "kind": "normal",
+          "cust": 0.1,
+          "bank": 0,
+          "sourceRow": 30
+        },
+        {
+          "label": "Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo nhận bàn giao chính thức",
+          "kind": "normal",
+          "cust": 0.25,
+          "bank": 0,
+          "sourceRow": 31
+        },
+        {
+          "label": "Phí Bảo trì",
+          "kind": "pbt",
+          "cust": 0.02,
+          "bank": 0,
+          "sourceRow": 32
+        },
+        {
+          "label": "Cấp Giấy Chứng Nhận Quyền sở hữu",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 33
+        }
+      ]
+    },
+    {
+      "id": "loan",
+      "name": "PATC vay ngân hàng",
+      "sourceSheet": "PATC vay_Toàn bộ",
+      "discount": 0,
+      "limited": false,
+      "regularOnly": false,
+      "loan": true,
+      "initialOnly": false,
+      "otherAllowed": true,
+      "roundVat": true,
+      "early": [
+        {
+          "label": "GĐ1  (trước 31/08)",
+          "rate": 0.01
+        },
+        {
+          "label": "GĐ2  (Từ 01/09-30/09)",
+          "rate": 0.005
+        },
+        {
+          "label": "Không áp dụng",
+          "rate": 0
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã bao gồm Phí Đăng ký)",
+          "kind": "deposit",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 23
+        },
+        {
+          "label": "Ký Hợp đồng mua bán (HĐMB)",
+          "kind": "adjust",
+          "cust": 0.05,
+          "bank": 0.55,
+          "sourceRow": 24
+        },
+        {
+          "label": "Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo nhận bàn giao chính thức",
+          "kind": "normal",
+          "cust": 0.15,
+          "bank": 0.15,
+          "sourceRow": 25
+        },
+        {
+          "label": "Phí Bảo trì",
+          "kind": "pbt",
+          "cust": 0.02,
+          "bank": 0,
+          "sourceRow": 26
+        },
+        {
+          "label": "Cấp Giấy Chứng Nhận Quyền sở hữu",
+          "kind": "normal",
+          "cust": 0,
+          "bank": 0.05,
+          "sourceRow": 27
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "name": "PATC đặc biệt - Rổ thường",
+      "sourceSheet": "PATC đặc biệt_Rổ thường",
+      "discount": 0.065,
+      "limited": false,
+      "regularOnly": true,
+      "loan": false,
+      "initialOnly": false,
+      "otherAllowed": true,
+      "roundVat": false,
+      "early": [
+        {
+          "label": "GĐ1  (trước 31/08)",
+          "rate": 0.01
+        },
+        {
+          "label": "GĐ2  (Từ 01/09-30/09)",
+          "rate": 0.005
+        },
+        {
+          "label": "Không áp dụng",
+          "rate": 0
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã bao gồm Phí Đăng ký)",
+          "kind": "deposit",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 22
+        },
+        {
+          "label": "Ký Hợp đồng mua bán (HĐMB)",
+          "kind": "adjust",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 23
+        },
+        {
+          "label": "Trong vòng 3 tháng kể từ ngày ký HĐMB",
+          "kind": "normal",
+          "cust": 0.1,
+          "bank": 0,
+          "sourceRow": 24
+        },
+        {
+          "label": "Trong vòng 6 tháng kể từ ngày đến hạn của Đợt thứ 3",
+          "kind": "normal",
+          "cust": 0.1,
+          "bank": 0,
+          "sourceRow": 25
+        },
+        {
+          "label": "Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo nhận bàn giao chính thức",
+          "kind": "normal",
+          "cust": 0.65,
+          "bank": 0,
+          "sourceRow": 26
+        },
+        {
+          "label": "Phí Bảo trì",
+          "kind": "pbt",
+          "cust": 0.02,
+          "bank": 0,
+          "sourceRow": 27
+        },
+        {
+          "label": "Cấp Giấy Chứng Nhận Quyền sở hữu",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 28
+        }
+      ]
+    },
+    {
+      "id": "fast",
+      "name": "PATC nhanh - Rổ thường",
+      "sourceSheet": "PATC nhanh_Rổ thường",
+      "discount": 0.13,
+      "limited": false,
+      "regularOnly": true,
+      "loan": false,
+      "initialOnly": false,
+      "otherAllowed": true,
+      "roundVat": true,
+      "early": [
+        {
+          "label": "GĐ1  (trước 31/08)",
+          "rate": 0.01
+        },
+        {
+          "label": "GĐ2  (Từ 01/09-30/09)",
+          "rate": 0.005
+        },
+        {
+          "label": "Không áp dụng",
+          "rate": 0
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã bao gồm Phí Đăng ký)",
+          "kind": "deposit",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 22
+        },
+        {
+          "label": "Ký Hợp đồng mua bán (HĐMB)",
+          "kind": "adjust",
+          "cust": 0.65,
+          "bank": 0,
+          "sourceRow": 23
+        },
+        {
+          "label": "Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo nhận bàn giao chính thức",
+          "kind": "normal",
+          "cust": 0.25,
+          "bank": 0,
+          "sourceRow": 24
+        },
+        {
+          "label": "Phí Bảo trì",
+          "kind": "pbt",
+          "cust": 0.02,
+          "bank": 0,
+          "sourceRow": 25
+        },
+        {
+          "label": "Cấp Giấy Chứng Nhận Quyền sở hữu",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 26
+        }
+      ]
+    },
+    {
+      "id": "limited-special",
+      "name": "PATC đặc biệt - Rổ đặc biệt",
+      "sourceSheet": "PATC đặc biệt_Rổ đặc biệt",
+      "discount": 0.065,
+      "limited": true,
+      "regularOnly": false,
+      "loan": false,
+      "initialOnly": false,
+      "otherAllowed": true,
+      "roundVat": false,
+      "early": [
+        {
+          "label": "Áp dụng",
+          "rate": 0.01
+        },
+        {
+          "label": "Không áp dụng",
+          "rate": 0
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã bao gồm Phí Đăng ký)",
+          "kind": "deposit",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 22
+        },
+        {
+          "label": "Ký Hợp đồng mua bán (HĐMB)",
+          "kind": "adjust",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 23
+        },
+        {
+          "label": "Trong vòng 3 tháng kể từ ngày ký HĐMB",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 24
+        },
+        {
+          "label": "Trong vòng 6 tháng kể từ ngày đến hạn của Đợt thứ 3",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 25
+        },
+        {
+          "label": "Trong vòng 6 tháng kể từ ngày đến hạn của Đợt thứ 4",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 26
+        },
+        {
+          "label": "Trong vòng 6 tháng kể từ ngày đến hạn của Đợt thứ 5",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 27
+        },
+        {
+          "label": "Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo nhận bàn giao chính thức",
+          "kind": "normal",
+          "cust": 0.65,
+          "bank": 0,
+          "sourceRow": 28
+        },
+        {
+          "label": "Phí Bảo trì",
+          "kind": "pbt",
+          "cust": 0.02,
+          "bank": 0,
+          "sourceRow": 29
+        },
+        {
+          "label": "Cấp Giấy Chứng Nhận Quyền sở hữu",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 30
+        }
+      ]
+    },
+    {
+      "id": "limited-fast1",
+      "name": "PATC nhanh 1 - Rổ đặc biệt",
+      "sourceSheet": "PATC nhanh 1_Rổ đặc biệt",
+      "discount": 0.13,
+      "limited": true,
+      "regularOnly": false,
+      "loan": false,
+      "initialOnly": false,
+      "otherAllowed": false,
+      "roundVat": true,
+      "early": [
+        {
+          "label": "Áp dụng",
+          "rate": 0.01
+        },
+        {
+          "label": "Không áp dụng",
+          "rate": 0
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã bao gồm Phí Đăng ký)",
+          "kind": "deposit",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 22
+        },
+        {
+          "label": "Ký Hợp đồng mua bán (HĐMB)",
+          "kind": "adjust",
+          "cust": 0.45,
+          "bank": 0,
+          "sourceRow": 23
+        },
+        {
+          "label": "Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo nhận bàn giao chính thức",
+          "kind": "normal",
+          "cust": 0.45,
+          "bank": 0,
+          "sourceRow": 24
+        },
+        {
+          "label": "Phí Bảo trì",
+          "kind": "pbt",
+          "cust": 0.02,
+          "bank": 0,
+          "sourceRow": 25
+        },
+        {
+          "label": "Cấp Giấy Chứng Nhận Quyền sở hữu",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 26
+        }
+      ]
+    },
+    {
+      "id": "limited-fast2",
+      "name": "PATC nhanh 2 - Rổ đặc biệt",
+      "sourceSheet": "PATC nhanh 2_Rổ đặc biệt",
+      "discount": 0.15,
+      "limited": true,
+      "regularOnly": false,
+      "loan": false,
+      "initialOnly": false,
+      "otherAllowed": false,
+      "roundVat": true,
+      "early": [
+        {
+          "label": "Áp dụng",
+          "rate": 0.01
+        },
+        {
+          "label": "Không áp dụng",
+          "rate": 0
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ký Thỏa thuận tham gia chương trình tài khoản đặc quyền (đã bao gồm Phí Đăng ký)",
+          "kind": "deposit",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 22
+        },
+        {
+          "label": "Ký Hợp đồng mua bán (HĐMB)",
+          "kind": "adjust",
+          "cust": 0.65,
+          "bank": 0,
+          "sourceRow": 23
+        },
+        {
+          "label": "Trong vòng 14 ngày kể từ ngày Chủ Đầu Tư ban hành Thông báo nhận bàn giao chính thức",
+          "kind": "normal",
+          "cust": 0.25,
+          "bank": 0,
+          "sourceRow": 24
+        },
+        {
+          "label": "Phí Bảo trì",
+          "kind": "pbt",
+          "cust": 0.02,
+          "bank": 0,
+          "sourceRow": 25
+        },
+        {
+          "label": "Cấp Giấy Chứng Nhận Quyền sở hữu",
+          "kind": "normal",
+          "cust": 0.05,
+          "bank": 0,
+          "sourceRow": 26
+        }
+      ]
+    }
+  ],
+  "bulk": [
+    {
+      "label": "1 căn",
+      "rate": 0
+    },
+    {
+      "label": "Từ 2 căn",
+      "rate": 0.005
+    },
+    {
+      "label": "Từ 3 căn",
+      "rate": 0.01
+    },
+    {
+      "label": "Từ 5 căn",
+      "rate": 0.015
+    }
+  ],
+  "loyalty": [
+    {
+      "label": "TAS",
+      "rate": 0.01
+    },
+    {
+      "label": "Palm Heights/Palm Residence",
+      "rate": 0.01
+    },
+    {
+      "label": "OCB",
+      "rate": 0.01
+    },
+    {
+      "label": "HVP",
+      "rate": 0.01
+    },
+    {
+      "label": "Không áp dụng",
+      "rate": 0
+    }
+  ]
+}

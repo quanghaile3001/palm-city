@@ -1,0 +1,32 @@
+/* Public toolbar only. Admin and the inventory grid keep their current styles. */
+.inventory-toolbar.board-tools{gap:8px;align-items:center}
+.inventory-toolbar.board-tools>p{min-width:0}
+.inventory-toolbar .find-unit{gap:8px;min-width:0}
+.inventory-toolbar .find-unit input{height:40px;min-height:40px;padding:0 12px}
+.inventory-toolbar .inventory-tools-actions{display:flex;align-items:center;gap:8px}
+.inventory-toolbar button{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex-shrink:0;height:40px;min-height:40px;padding:0 12px;border:1px solid #cbd0c2;border-radius:7px;background:var(--ui-paper);color:var(--ui-green);font-size:12px;font-weight:500;line-height:1.2;white-space:nowrap;box-shadow:none;cursor:pointer;transition:background-color .15s,border-color .15s}
+.inventory-toolbar .inventory-icon-button{width:auto;font-size:12px}
+.inventory-toolbar #inventory-help,.inventory-toolbar #inventory-refresh{font-size:12px;font-weight:500}
+.inventory-toolbar #inventory-refresh::before{content:none;display:none;mask:none}
+.inventory-toolbar button svg{display:block;width:17px;height:17px;flex:0 0 17px}
+.inventory-toolbar .find-unit button{background:var(--ui-green);border-color:var(--ui-green);color:#fff;min-width:76px}
+.inventory-toolbar button:hover{background:#e3e8dc;border-color:#9dab93}
+.inventory-toolbar .find-unit button:hover{background:#2f402f;border-color:#2f402f}
+.inventory-toolbar #inventory-help[aria-expanded=true]{background:#e0e7d7;border-color:#9dab93}
+.inventory-toolbar button:focus-visible{outline:2px solid #708568;outline-offset:3px}
+.inventory-toolbar button:disabled{opacity:.6;cursor:wait}
+.inventory-toolbar #inventory-refresh[aria-busy=true] svg{animation:inventory-toolbar-refresh 1s linear infinite}
+.inventory-toolbar .inventory-legend{min-width:250px;max-width:calc(100vw - 24px);right:16px;padding:14px 16px}
+@keyframes inventory-toolbar-refresh{to{transform:rotate(360deg)}}
+@media(max-width:900px){
+ .inventory-toolbar.board-tools{display:flex;gap:6px;padding:6px 8px 0}
+ .inventory-toolbar.board-tools>p{display:none}
+ .inventory-toolbar .find-unit{flex:1;gap:6px}
+ .inventory-toolbar .find-unit input{width:0;flex:1;min-width:0;height:44px;min-height:44px;font-size:16px;padding:0 10px}
+ .inventory-toolbar .inventory-tools-actions{gap:6px}
+ .inventory-toolbar button,.inventory-toolbar .find-unit button,.inventory-toolbar .inventory-icon-button{height:44px;min-height:44px;width:44px;min-width:44px;padding:0}
+ .inventory-toolbar .inventory-button-label{display:none}
+ .inventory-toolbar button svg{width:18px;height:18px;flex-basis:18px}
+ .inventory-toolbar .inventory-legend{right:8px;min-width:245px}
+}
+@media(prefers-reduced-motion:reduce){.inventory-toolbar button{transition:none}.inventory-toolbar #inventory-refresh[aria-busy=true] svg{animation:none}}
